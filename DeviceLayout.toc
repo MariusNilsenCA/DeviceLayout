@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: DeviceLayout
+## Notes: Remembers one Edit Mode layout per device (PC, Steam Deck) and selects it at login.
+## Author: MariusNilsenCA
+## Version: v1.0.0
+## SavedVariables: DeviceLayoutDB
+
+DeviceLayout.lua
